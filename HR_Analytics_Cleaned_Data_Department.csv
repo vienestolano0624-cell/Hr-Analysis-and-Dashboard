@@ -1,0 +1,9 @@
+department_id,department_name,business_unit,target_headcount
+1,Human Resources,Corporate,12
+2,Finance,Corporate,10
+3,Information Technology,Technology,18
+4,Sales,Commercial,20
+5,Marketing,Commercial,14
+6,Operations,Operations,22
+7,Customer Support,Operations,16
+8,Research and Development,Technology,19
