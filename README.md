@@ -47,6 +47,13 @@
 - Designed an interactive dashboard to communicate key findings and business insights.
 - <a href="https://github.com/vienestolano0624-cell/Hr-Analysis-and-Dashboard/blob/main/HR.Dashboard.pbix"> HR Dashboard</a>
 
+# Dashboard Screenshot 
+- <a href="https://github.com/vienestolano0624-cell/Hr-Analysis-and-Dashboard/blob/main/Emplyoees%20Dashboard%20Screenshot.png"> Employees Dashboard</a>
+- <a href="https://github.com/vienestolano0624-cell/Hr-Analysis-and-Dashboard/blob/main/Attrition%20Dashboard%20Screenshot.png"> Attrition Dashboard</a>
+
+# Conclusion 
+- By using data-driven insights, the organization can make more informed HR decisions, improve employee retention, increase workforce productivity, and create a healthier working environment and the company should adopt a proactive, data-driven HR strategy that focuses on employee retention, engagement, and long-term workforce development.
+
 
 
 
